@@ -437,7 +437,7 @@ tbody tr.editing td{background:rgba(74,144,217,.08)}
 @media (max-width:400px){.br h1{font-size:13px}.tab{padding:14px 12px;font-size:13.5px}main{padding:12px 12px 50px}.pbody{padding:14px}.sg{grid-template-columns:1fr}.cp{grid-template-columns:1fr}.ce-grid{grid-template-columns:1fr}}
 </style></head>
 <body>
-<div class="lo" id="lo"><div class="lc"><div class="ll">澳</div><h1 data-i18n="appTitle">澳門六大休企服務評核系統</h1><p class="ls" data-i18n="appSubtitle">MRSC 神秘顧客評核平台 · 2026</p>
+<div class="lo" id="lo"><div class="lc"><div class="ll">M</div><h1 data-i18n="appTitle">休企考察系統</h1><p class="ls" data-i18n="appSubtitle">MRSC 神秘顧客考察平台</p>
 <div class="lf">
 <label><span data-i18n="inspectorName">考察人員姓名 <span style="color:var(--gold)">*</span></span><input type="text" id="ln" data-i18n-ph="inspectorNamePh" placeholder="請輸入您的真實姓名（至少 2 個字）" autocomplete="off"></label>
 <label><span data-i18n="inspectorId">考察人員編號（選填）</span><input type="text" id="lid" data-i18n-ph="inspectorIdPh" placeholder="例：MRSC-A-015" autocomplete="off" maxlength="30"></label>
@@ -446,7 +446,7 @@ tbody tr.editing td{background:rgba(74,144,217,.08)}
 
 <div id="app" style="display:none">
 <header class="top">
-<div class="br"><div class="lg">澳</div><div><h1 data-i18n="headerTitle">澳門六大休企服務評核</h1><p>MRSC 2026</p></div></div>
+<div class="br"><div class="lg">M</div><div><h1 data-i18n="headerTitle">休企考察系統</h1><p>MRSC</p></div></div>
 <div class="tb">
 <button class="btn bg bs" id="btnLang" type="button" title="Language"><span id="langIcon">EN</span></button>
 <button class="btn bg bs" id="btnTheme" type="button" title="切換日間/夜間"><span id="themeIcon">🌙</span></button>
@@ -481,7 +481,7 @@ tbody tr.editing td{background:rgba(74,144,217,.08)}
 <section class="tc on" data-tab="dashboard">
 <div class="welcome">
 <h2><span data-i18n="welcomePrefix">歡迎，</span><span class="name" id="dashName">考察人員</span></h2>
-<p data-i18n="welcomeDesc">感謝您參與澳門六大休企服務評核。請於下方選擇要進行的操作。</p>
+<p data-i18n="welcomeDesc">感謝您使用休企考察系統。請於下方選擇要進行的操作。</p>
 <div class="wmeta">
 <div class="wmeta-i"><div class="lbl" data-i18n="wMetaId">人員編號</div><div class="val" id="dashId">—</div></div>
 <div class="wmeta-i"><div class="lbl" data-i18n="wMetaDate">今日日期</div><div class="val" id="dashToday">—</div></div>
@@ -685,15 +685,15 @@ const getLang=()=>{try{return localStorage.getItem(LANG_KEY)==='en'?'en':'zh';}c
 const setLangStorage=l=>{try{localStorage.setItem(LANG_KEY,l);}catch(e){}};
 let LANG=getLang();
 const T={
-  appTitle:['澳門六大休企服務評核系統','Macau Six IRs Service Assessment System'],
-  appSubtitle:['MRSC 神秘顧客評核平台 · 2026','MRSC Mystery Customer Assessment Platform · 2026'],
+  appTitle:['休企考察系統','Macau Six IRs Service Assessment System'],
+  appSubtitle:['MRSC 神秘顧客考察平台','MRSC Mystery Customer Assessment Platform'],
   inspectorName:['考察人員姓名 <span style="color:var(--gold)">*</span>','Inspector Name <span style="color:var(--gold)">*</span>'],
   inspectorNamePh:['請輸入您的真實姓名（至少 2 個字）','Enter your real name (min 2 chars)'],
   inspectorId:['考察人員編號（選填）','Inspector ID (Optional)'],
   inspectorIdPh:['例：MRSC-A-015','e.g. MRSC-A-015'],
   enterSystem:['進入系統','Enter System'],
   loginNote:['本系統僅供授權考察人員使用。<br>所有考察記錄一經提交，將自動存檔並標註提交時間、人員身份及 GPS 位置。','For authorized inspectors only.<br>All records are archived with timestamp, inspector ID and GPS location.'],
-  headerTitle:['澳門六大休企服務評核','Macau Six IRs Service Assessment'],
+  headerTitle:['休企考察系統','IRs Service Assessment'],
   inspectorLabel:['考察人員','Inspector'],
   logout:['登出','Logout'],
   menu:['☰ 選單','☰ Menu'],
@@ -711,7 +711,7 @@ const T={
   tabRecords:['考察記錄','Records'],
   tabAnalysis:['對比分析','Analysis'],
   welcomePrefix:['歡迎，','Welcome, '],
-  welcomeDesc:['感謝您參與澳門六大休企服務評核。請於下方選擇要進行的操作。','Thank you for participating. Please choose an action below.'],
+  welcomeDesc:['感謝您使用休企考察系統。請於下方選擇要進行的操作。','Thank you for participating. Please choose an action below.'],
   wMetaId:['人員編號','Inspector ID'],
   wMetaDate:['今日日期','Today'],
   wMetaVersion:['系統版本','Version'],
